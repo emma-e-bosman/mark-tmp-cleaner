@@ -1,0 +1,1 @@
+Cleans aged temp directory entries configured via TOML while sparing vim mark targets, streaming a line-buffered unified diff.
